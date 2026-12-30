@@ -1,0 +1,67 @@
+{
+  "logistic_regression": {
+    "auc": 0.8203,
+    "gini": 0.6407,
+    "ks": 0.4827,
+    "brier": 0.0844
+  },
+  "xgboost_monotone": {
+    "auc": 0.8149,
+    "gini": 0.6298,
+    "ks": 0.4732,
+    "brier": 0.0856
+  },
+  "test_rows": 6697,
+  "test_default_rate": 0.1221,
+  "best_iteration": 191,
+  "backtest": {
+    "collateral_rule": {
+      "approval_rate": 0.2419,
+      "default_rate_of_approved": 0.1062,
+      "approval_women_vs_men": [
+        0.1478,
+        0.2774
+      ]
+    },
+    "model_same_approval_rate": {
+      "approval_rate": 0.2419,
+      "default_rate_of_approved": 0.0148,
+      "approval_women_vs_men": [
+        0.2475,
+        0.2398
+      ]
+    },
+    "model_5pct_default_target": {
+      "approval_rate": 0.6931,
+      "default_rate_of_approved": 0.05,
+      "score_cutoff": 531,
+      "approval_women_vs_men": [
+        0.6914,
+        0.6938
+      ]
+    }
+  },
+  "top_drivers_mean_abs_shap": {
+    "emi_to_net_cashflow": 0.3698999881744385,
+    "mfs_inflow_cv": 0.34290000796318054,
+    "mfs_net_cashflow_ratio": 0.33480000495910645,
+    "prior_mfi_late_payments": 0.2362000048160553,
+    "supplier_payment_regularity": 0.2054000049829483,
+    "mobile_topup_regularity": 0.14419999718666077,
+    "utility_on_time_ratio": 0.13089999556541443,
+    "mfs_low_months": 0.13040000200271606,
+    "mfs_avg_monthly_inflow": 0.042100001126527786,
+    "business_age_years": 0.03799999877810478
+  }
+}
+   min_score  max_score  applicants  avg_pd  actual_default_rate
+0        300        449         680  0.4761               0.4868
+1        450        497         668  0.2190               0.2275
+2        498        529         679  0.1420               0.1429
+3        530        554         672  0.1005               0.1116
+4        555        580         661  0.0731               0.0938
+5        581        603         683  0.0529               0.0527
+6        604        625         650  0.0395               0.0415
+7        626        649         672  0.0291               0.0283
+8        650        678         676  0.0205               0.0118
+9        679        763         656  0.0123               0.0168

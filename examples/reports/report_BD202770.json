@@ -1,0 +1,100 @@
+{
+  "applicant_id": "BD202770",
+  "score": 556,
+  "probability_of_default": 0.0842,
+  "decision": "Refer to loan officer (instalment above net cash flow)",
+  "approval_cutoff": 548,
+  "main_risk_factors": [
+    "Loan instalment is large compared with monthly net cash flow",
+    "Spends almost everything the business earns"
+  ],
+  "main_strengths": [
+    "Active phone usage",
+    "Steady monthly business income",
+    "Pays utility bills every month"
+  ],
+  "affordability": {
+    "options": [
+      {
+        "tenure_months": 6,
+        "max_loan_bdt": 37000,
+        "monthly_instalment_bdt": 6605,
+        "score": 600
+      },
+      {
+        "tenure_months": 12,
+        "max_loan_bdt": 71000,
+        "monthly_instalment_bdt": 6714,
+        "score": 601
+      },
+      {
+        "tenure_months": 18,
+        "max_loan_bdt": 101000,
+        "monthly_instalment_bdt": 6737,
+        "score": 602
+      },
+      {
+        "tenure_months": 24,
+        "max_loan_bdt": 128000,
+        "monthly_instalment_bdt": 6768,
+        "score": 602
+      }
+    ],
+    "suggestion": "The requested Tk 108,000 is approvable if spread over 24 months (instalment about Tk 5,710) instead of 6. Alternatively, up to Tk 128,000 over 24 months."
+  },
+  "loan_request": {
+    "amount": 108000.0,
+    "tenure": 6
+  },
+  "cash_flow_summary": {
+    "statement_period": "2025-10-26 to 2026-10-25",
+    "months_of_history": 12.0,
+    "monthly_business_inflow_bdt": [
+      54402,
+      51458,
+      29640,
+      92661,
+      72096,
+      65213,
+      64830,
+      45418,
+      53744,
+      102429,
+      46991,
+      82538
+    ],
+    "avg_monthly_net_cashflow_bdt": 6773,
+    "estimated_monthly_instalment_bdt": 19281
+  },
+  "transactions_by_type": {
+    "customer_payment": 243,
+    "supplier_or_transfer": 44,
+    "cash_out": 35,
+    "recharge": 28,
+    "cash_in": 13,
+    "bill": 10
+  },
+  "data_quality": {
+    "sources": [
+      {
+        "file": "nagad_style_BD202770.xlsx",
+        "header_row": 2,
+        "columns_detected": {
+          "date": "তারিখ",
+          "description": "বিবরণ",
+          "counterparty": "নম্বর",
+          "debit": "ডেবিট",
+          "credit": "ক্রেডিট",
+          "balance": "ব্যালেন্স"
+        },
+        "amount_style": "debit/credit columns",
+        "transactions": 373,
+        "warnings": []
+      }
+    ],
+    "warnings": [
+      "Policy check: requested instalment Tk 19,281 is more than average monthly net cash flow Tk 6,773 (DSCR 0.35 < 1.0)"
+    ]
+  },
+  "model_version": "0.2-synthetic"
+}

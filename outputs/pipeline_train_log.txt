@@ -1,0 +1,54 @@
+{
+  "train_rows": 4021,
+  "test_rows": 1979,
+  "test_default_rate": 0.1223,
+  "auc": 0.7904,
+  "gini": 0.5807,
+  "ks": 0.4491,
+  "approval_rate_at_5pct_default": 0.6291,
+  "score_cutoff_5pct_default": 548,
+  "women_vs_men_approval": [
+    0.6571,
+    0.6216
+  ],
+  "best_iteration": 73,
+  "score_quintiles": {
+    "(320.999, 493.0]": {
+      "applicants": 401,
+      "avg_pd": 0.3301999866962433,
+      "actual": 0.3441
+    },
+    "(493.0, 556.0]": {
+      "applicants": 395,
+      "avg_pd": 0.12049999833106995,
+      "actual": 0.119
+    },
+    "(556.0, 592.0]": {
+      "applicants": 403,
+      "avg_pd": 0.06669999659061432,
+      "actual": 0.0794
+    },
+    "(592.0, 619.0]": {
+      "applicants": 389,
+      "avg_pd": 0.04399999976158142,
+      "actual": 0.0411
+    },
+    "(619.0, 650.0]": {
+      "applicants": 391,
+      "avg_pd": 0.031300000846385956,
+      "actual": 0.023
+    }
+  },
+  "top_features_by_gain": {
+    "topup_per_month": 54.04,
+    "supplier_payment_regularity": 37.28,
+    "n_regular_suppliers": 19.68,
+    "topup_month_ratio": 14.99,
+    "mfs_inflow_cv": 12.98,
+    "emi_to_net_cashflow": 12.64,
+    "mfs_net_cashflow_ratio": 10.1,
+    "bill_payment_month_ratio": 10.03,
+    "mfs_low_months": 9.21,
+    "prior_mfi_late_payments": 9.11
+  }
+}

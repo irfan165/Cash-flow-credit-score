@@ -1,0 +1,167 @@
+{
+  "features": [
+    "emi_to_net_cashflow",
+    "loan_to_avg_inflow",
+    "mfs_inflow_cv",
+    "mfs_low_months",
+    "mfs_net_cashflow_ratio",
+    "mfs_min_balance_ratio",
+    "mfs_low_balance_day_share",
+    "mfs_inflow_trend",
+    "mfs_unique_payers",
+    "mfs_top_payer_share",
+    "mfs_cash_in_reliance",
+    "bill_payment_month_ratio",
+    "bill_day_std",
+    "topup_month_ratio",
+    "supplier_payment_regularity",
+    "n_regular_suppliers",
+    "business_age_years",
+    "has_trade_license",
+    "prior_mfi_late_payments",
+    "prior_mfi_loans",
+    "mfs_avg_monthly_inflow",
+    "mfs_avg_txn_count",
+    "mfs_seasonal_peak_ratio",
+    "topup_per_month",
+    "tenure_months",
+    "sector_tailoring_garments",
+    "sector_agri_trading",
+    "sector_food_vendor",
+    "sector_electronics_repair",
+    "sector_transport",
+    "sector_handicrafts",
+    "sector_poultry_fisheries"
+  ],
+  "reasons": {
+    "emi_to_net_cashflow": [
+      1,
+      "Loan instalment is large compared with monthly net cash flow",
+      "Instalment is comfortably covered by net cash flow"
+    ],
+    "loan_to_avg_inflow": [
+      1,
+      "Loan is large compared with monthly business income",
+      "Loan size is modest for the business's income"
+    ],
+    "mfs_inflow_cv": [
+      1,
+      "Monthly business income is very irregular",
+      "Steady monthly business income"
+    ],
+    "mfs_low_months": [
+      1,
+      "Some months with almost no business income",
+      "No months where income collapsed"
+    ],
+    "mfs_net_cashflow_ratio": [
+      -1,
+      "Spends almost everything the business earns",
+      "Keeps a healthy surplus after expenses"
+    ],
+    "mfs_min_balance_ratio": [
+      -1,
+      "Wallet balance often runs close to zero",
+      "Keeps a cash buffer in the wallet"
+    ],
+    "mfs_low_balance_day_share": [
+      1,
+      "Many days with a near-empty wallet",
+      "Rarely runs the wallet down to empty"
+    ],
+    "mfs_inflow_trend": [
+      -1,
+      "Business income is declining",
+      "Business income is growing"
+    ],
+    "mfs_unique_payers": [
+      -1,
+      "Few different customers pay into the wallet",
+      "Broad customer base"
+    ],
+    "mfs_top_payer_share": [
+      1,
+      "Income depends heavily on one customer",
+      "Income is spread across many customers"
+    ],
+    "mfs_cash_in_reliance": [
+      1,
+      "Relies on cash top-ups to keep the wallet running",
+      "Wallet runs on business income, not cash top-ups"
+    ],
+    "bill_payment_month_ratio": [
+      -1,
+      "Utility bills are skipped in some months",
+      "Pays utility bills every month"
+    ],
+    "bill_day_std": [
+      1,
+      "Utility bills are paid at irregular times",
+      "Pays utility bills at a consistent time each month"
+    ],
+    "topup_month_ratio": [
+      -1,
+      "Irregular mobile top-up pattern",
+      "Regular mobile top-up pattern"
+    ],
+    "supplier_payment_regularity": [
+      -1,
+      "Pays main suppliers irregularly",
+      "Pays main suppliers regularly"
+    ],
+    "n_regular_suppliers": [
+      -1,
+      "No regular supplier relationships",
+      "Has regular supplier relationships"
+    ],
+    "business_age_years": [
+      -1,
+      "Business is very new",
+      "Established business"
+    ],
+    "has_trade_license": [
+      -1,
+      "No trade licence",
+      "Holds a trade licence"
+    ],
+    "prior_mfi_late_payments": [
+      1,
+      "Late payments on previous microfinance loans",
+      "Clean repayment record on previous loans"
+    ],
+    "prior_mfi_loans": [
+      0,
+      "Limited borrowing history",
+      "Experienced borrower"
+    ],
+    "mfs_avg_monthly_inflow": [
+      0,
+      "Low business turnover",
+      "Strong business turnover"
+    ],
+    "mfs_avg_txn_count": [
+      0,
+      "Few customer transactions",
+      "High customer transaction volume"
+    ],
+    "mfs_seasonal_peak_ratio": [
+      0,
+      "Income depends on a peak season",
+      "Income is spread across the year"
+    ],
+    "topup_per_month": [
+      0,
+      "Very low phone activity",
+      "Active phone usage"
+    ],
+    "tenure_months": [
+      0,
+      "Long tenure for this business",
+      "Tenure suits the business"
+    ]
+  },
+  "cutoff": 548,
+  "refer_band": 30,
+  "annual_rate": 0.24,
+  "version": "0.2-synthetic"
+}

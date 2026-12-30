@@ -1,0 +1,95 @@
+{
+  "applicant_id": "BD201052",
+  "score": 632,
+  "probability_of_default": 0.031,
+  "decision": "Approve",
+  "approval_cutoff": 548,
+  "main_risk_factors": [],
+  "main_strengths": [
+    "Active phone usage",
+    "Steady monthly business income",
+    "Instalment is comfortably covered by net cash flow"
+  ],
+  "affordability": {
+    "options": [
+      {
+        "tenure_months": 6,
+        "max_loan_bdt": 34000,
+        "monthly_instalment_bdt": 6070,
+        "score": 633
+      },
+      {
+        "tenure_months": 12,
+        "max_loan_bdt": 65000,
+        "monthly_instalment_bdt": 6146,
+        "score": 632
+      },
+      {
+        "tenure_months": 18,
+        "max_loan_bdt": 92000,
+        "monthly_instalment_bdt": 6137,
+        "score": 629
+      },
+      {
+        "tenure_months": 24,
+        "max_loan_bdt": 117000,
+        "monthly_instalment_bdt": 6186,
+        "score": 629
+      }
+    ],
+    "suggestion": "Requested loan is affordable; up to Tk 117,000 over 24 months would still pass."
+  },
+  "loan_request": {
+    "amount": 98000.0,
+    "tenure": 24
+  },
+  "cash_flow_summary": {
+    "statement_period": "2025-09-25 to 2026-09-24",
+    "months_of_history": 12.0,
+    "monthly_business_inflow_bdt": [
+      20396,
+      24545,
+      23119,
+      25632,
+      17774,
+      25305,
+      46083,
+      27069,
+      28041,
+      32804,
+      26491,
+      24410
+    ],
+    "avg_monthly_net_cashflow_bdt": 6199,
+    "estimated_monthly_instalment_bdt": 5181
+  },
+  "transactions_by_type": {
+    "customer_payment": 226,
+    "recharge": 42,
+    "supplier_or_transfer": 42,
+    "cash_out": 42,
+    "cash_in": 17,
+    "bill": 11
+  },
+  "data_quality": {
+    "sources": [
+      {
+        "file": "bkash_style_BD201052.csv",
+        "header_row": 4,
+        "columns_detected": {
+          "date": "Date & Time",
+          "txn_id": "Transaction ID",
+          "description": "Transaction Type",
+          "counterparty": "From/To",
+          "amount": "Amount (BDT)",
+          "balance": "Balance"
+        },
+        "amount_style": "single amount column (direction inferred from transaction type)",
+        "transactions": 380,
+        "warnings": []
+      }
+    ],
+    "warnings": []
+  },
+  "model_version": "0.2-synthetic"
+}

@@ -1,0 +1,21 @@
+{
+  "sector": "tailoring_garments",
+  "business_age_years": 4.5,
+  "has_trade_license": 1,
+  "tenure_months": 12,
+  "emi_to_net_cashflow": 1.4,
+  "mfs_avg_monthly_inflow": 72000,
+  "mfs_inflow_cv": 0.42,
+  "mfs_inflow_trend": 0.01,
+  "mfs_low_months": 1,
+  "mfs_avg_txn_count": 48,
+  "mfs_unique_payers": 63,
+  "mfs_net_cashflow_ratio": 0.17,
+  "mfs_min_balance_ratio": 0.12,
+  "mfs_seasonal_peak_ratio": 1.6,
+  "utility_on_time_ratio": 0.83,
+  "mobile_topup_regularity": 0.7,
+  "supplier_payment_regularity": 0.66,
+  "prior_mfi_loans": 2,
+  "prior_mfi_late_payments": 1
+}
